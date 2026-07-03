@@ -1,0 +1,104 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Form_baocao.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_Blur_Background.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_chinhsach_bm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_chinhsach_dathang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_chinhsach_tv.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_chitiet_donhang_can_giao.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_chitiet_donhang_kh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_chitiet_donhang_online_ql.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_giohang_kh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_hienthi_donhon_online_kh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_hoadon_dc_in.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_huy_hang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_luu_tt_kh_moi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_ql_dh_online.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_ql_donhang_cangiao.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_ql_hoadon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_ql_khachhang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_ql_kho.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_ql_nguoidung.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_ql_nhacc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_ql_sanpham.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_ql_uu_dai_voucher_gift.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_QR_VNPAY.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_tai_khoan_kh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_taodh_pos.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_taophieu_kiemke.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_taophieu_nhapkho.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_thanhtoan_donhang_online.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_trang_chu_KH.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_dang_ki.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_Dang_Nhap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_trang_chu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form_uudai_kh.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Khoa luan tot nghiep Le Quang Thanh - App quan li nong san\\QL_NONGSAN\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DEC8D994-01F3-2DA8-A846-7FB066970525}|QL_NONGSAN\\QL_NONGSAN.csproj|d:\\khoa luan tot nghiep le quang thanh - app quan li nong san\\ql_nongsan\\ql_nongsan\\form_baocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEC8D994-01F3-2DA8-A846-7FB066970525}|QL_NONGSAN\\QL_NONGSAN.csproj|solutionrelative:ql_nongsan\\form_baocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEC8D994-01F3-2DA8-A846-7FB066970525}|QL_NONGSAN\\QL_NONGSAN.csproj|D:\\Khoa luan tot nghiep Le Quang Thanh - App quan li nong san\\QL_NONGSAN\\ql_nongsan\\form_baocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DEC8D994-01F3-2DA8-A846-7FB066970525}|QL_NONGSAN\\QL_NONGSAN.csproj|solutionrelative:ql_nongsan\\form_baocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form_baocao.cs",
+              "DocumentMoniker": "D:\\Khoa luan tot nghiep Le Quang Thanh - App quan li nong san\\QL_NONGSAN\\QL_NONGSAN\\Form_baocao.cs",
+              "RelativeDocumentMoniker": "QL_NONGSAN\\Form_baocao.cs",
+              "ToolTip": "D:\\Khoa luan tot nghiep Le Quang Thanh - App quan li nong san\\QL_NONGSAN\\QL_NONGSAN\\Form_baocao.cs",
+              "RelativeToolTip": "QL_NONGSAN\\Form_baocao.cs",
+              "ViewState": "AgIAACgLAAAAAAAAAADwv1ALAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T06:15:30.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form_baocao.cs [Design]",
+              "DocumentMoniker": "D:\\Khoa luan tot nghiep Le Quang Thanh - App quan li nong san\\QL_NONGSAN\\QL_NONGSAN\\Form_baocao.cs",
+              "RelativeDocumentMoniker": "QL_NONGSAN\\Form_baocao.cs",
+              "ToolTip": "D:\\Khoa luan tot nghiep Le Quang Thanh - App quan li nong san\\QL_NONGSAN\\QL_NONGSAN\\Form_baocao.cs [Design]",
+              "RelativeToolTip": "QL_NONGSAN\\Form_baocao.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T06:15:26.968Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
